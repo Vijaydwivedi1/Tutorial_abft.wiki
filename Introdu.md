@@ -7,18 +7,3 @@ In this tutorial, we will explore the technical implementation of our consensus 
 
 > For ABFT to correctly work it is important that the f + 1 instances receive the same client requests.
 
-Async Byzantine Fault Tolerant Protocol
-ABFT makes extensive use of coroutines and the async/await keywords in Python, and as such, requires Python version 3.5.0 or later.
-After cloning the repo, from the root directory of the repo, install it:
-
-`pip install -e .`
-
-From here, you can play with the command-line interface:
-
-`python -m abft.cli`
-
-Or you can run the tests:
-
-`python -m abft.test`
-
-
