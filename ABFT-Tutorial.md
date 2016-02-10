@@ -2,7 +2,7 @@ In this tutorial, we will explore the technical implementation of our consensus 
 
 **Some of the key points to remember:**
 * At most **f = ⌊(N-1)/3 ⌋**  nodes (physical machine) are faulty, i.e. lower bound of (N-1)/3  e.g If Nodes (N) = 4, then faulty node (f) = 1
-* 	
+	
 * Each node runs **f+1 protocol instances**. If nodes are 4, then faulty node (f) =1 and protocol instances will be 2
 
 > For ABFT to correctly work it is important that the f + 1 instances receive the same client requests.
