@@ -1,8 +1,8 @@
 In this tutorial, we will explore the technical implementation of our consensus protocol [name]. For ease of understanding, we will make use of 1 client, 4 nodes (alpha, beta, gamma and delta) and 2 instances (1 master and 1 backup)
 
 **Some of the key points to remember:**
-1. At most **f = ⌊(N-1)/3 ⌋**  nodes (physical machine) are faulty, i.e. lower bound of (N-1)/3  e.g If Nodes (N) = 4, then faulty node (f) = 1	
-2. Each node runs **f+1 protocol instances**. If nodes are 4, then faulty node (f) =1 and protocol instances will be 2
+1. * At most **f = ⌊(N-1)/3 ⌋**  nodes (physical machine) are faulty, i.e. lower bound of (N-1)/3  e.g If Nodes (N) = 4, then faulty node (f) = 1	
+1. * Each node runs **f+1 protocol instances**. If nodes are 4, then faulty node (f) =1 and protocol instances will be 2
 
 **For ABFT to correctly work it is important that the f + 1 instances receive the same client requests.**
 
